@@ -1,0 +1,15 @@
+[package]
+name = "insaniquarium_listener"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clearscreen = "4.0.2"
+crossterm = "0.29.0"
+proc_mem = "0.1.6"
+ratatui = "0.29.0"
+serde_json = "1.0.145"
+winapi = { version = "0.3", features = ["errhandlingapi", "winerror", "namedpipeapi", "std", "consoleapi", "fileapi", "handleapi", "winbase", "wincon", "winuser", "processenv", "winnt"] }
+
+[lib]
+crate-type = ["cdylib"]
